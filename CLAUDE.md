@@ -22,3 +22,16 @@ The user's textbook is their primary material. When they paste textbook pages:
 ### Quizlet connector
 
 If the Quizlet connector is connected in the session, use it to create the sets from the TSV files. Its tool generates flashcards rather than importing them verbatim, so compare a few created cards with the TSV before reporting success. If it is not connected, point the user to the import page above.
+
+## Handoff
+
+When the user says "handoff", reply with a handoff note for this chat, ready to paste into a new one. Each new chat starts without memory, so the note must stand on its own. Put it in the reply, not in a file or a commit: it holds personal details that don't belong in this repo.
+
+Use these parts, and leave out any that would be empty:
+
+1. **What this chat is:** its name and purpose, what it can and can't do (tools, connectors, Chrome, access to the Mac), and any approvals or limits it has picked up.
+2. **Facts we established:** conclusions reached in this chat that a new chat would otherwise have to work out again.
+3. **Where things stand:** a table of the work or sessions this chat touched, with status (active, archived, done) and notes such as file locations, links and deadlines.
+4. **Open to-dos:** what is left for the user, with dates, earliest first.
+
+Write dates in full (Dec 7, not "tomorrow"), give links and file paths whole, and say plainly when something is still unverified.
